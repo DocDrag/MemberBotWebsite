@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Bot - Terms of Service</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f8fafc; position: relative; }
+        h1 { color: #5865F2; border-bottom: 2px solid #5865F2; padding-bottom: 10px; }
+        .section { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); margin-bottom: 20px; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 10px; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #5865F2; text-decoration: none; font-weight: bold; }
+        .lang-btn { position: absolute; top: 20px; right: 20px; background: #e2e8f0; color: #334155; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <button class="lang-btn" onclick="toggleLang()">TH / EN</button>
+    <a href="index.html" class="back-link">← Home</a>
+
+    <div id="lang-en">
+        <h1>Terms of Service</h1>
+        <div class="section">
+            <p>By adding <strong>Member Bot</strong> to your server, you agree to the following Terms of Service:</p>
+            <ul>
+                <li><strong>Scope of Service:</strong> Member Bot is an automated tool designed to manage memberships, assign roles via reactions, and track subscription expiration dates according to administrator settings.</li>
+                <li><strong>Automated Actions:</strong> The bot can automatically assign roles, remove roles (downgrade), and issue expiration warnings based on the predefined logic and daily checks. Server administrators are responsible for ensuring correct bot setup and role permissions.</li>
+                <li><strong>Limitation of Liability:</strong> <u>This bot is provided "as-is" without any warranties.</u> The developer shall NOT be held liable for any damages, monetary losses, or incorrect role assignments resulting from administrator misconfigurations or human errors (e.g., clicking the wrong reaction emoji). As the bot is not designed with functionalities to remove users (Kick/Ban) or permanently delete data, the developer assumes no responsibility for such administrative actions or data modifications within your server. Server owners assume full responsibility for managing their own communities and subscriptions.</li>
+                <li><strong>Service Availability:</strong> We do not guarantee 100% uptime. The service may be interrupted for maintenance, updates, or unforeseen technical issues without prior notice.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="lang-th" style="display: none;">
+        <h1>ข้อกำหนดการให้บริการ (Terms of Service)</h1>
+        <div class="section">
+            <p>การนำ <strong>Member Bot</strong> ไปใช้งานในเซิร์ฟเวอร์ของคุณ ถือว่าคุณได้ยอมรับข้อกำหนดการให้บริการดังต่อไปนี้:</p>
+            <ul>
+                <li><strong>ขอบเขตการทำงาน:</strong> Member Bot เป็นแอปพลิเคชันระบบอัตโนมัติที่ช่วยจัดการระบบสมาชิก การให้ยศผ่านอีโมจิ (Reaction) และตรวจสอบวันหมดอายุของสมาชิกตามที่ผู้ดูแลเซิร์ฟเวอร์ตั้งค่าไว้</li>
+                <li><strong>การทำงานอัตโนมัติ:</strong> บอทสามารถให้ยศ ลดยศ และส่งข้อความแจ้งเตือนการหมดอายุได้อัตโนมัติ ผู้ดูแลเซิร์ฟเวอร์มีหน้าที่ตรวจสอบความถูกต้องของการตั้งค่าและสิทธิ์ของบอทให้เรียบร้อย</li>
+                <li><strong>การจำกัดความรับผิดชอบ (Limitation of Liability):</strong> <u>ระบบนี้ให้บริการ "ตามสภาพที่เป็นอยู่" (as-is) โดยไม่มีการรับประกันใดๆ ทั้งสิ้น</u> ผู้พัฒนาจะไม่รับผิดชอบต่อความเสียหาย การสูญเสียรายได้ หรือความผิดพลาดในการให้ยศที่เกิดจากการตั้งค่าผิดพลาดของผู้ดูแล หรือการกดอีโมจิ (Reaction) ผิดพลาดโดยมนุษย์ เนื่องจากระบบไม่ได้ถูกออกแบบมาให้มีฟังก์ชันในการเชิญผู้ใช้ออก (Kick/Ban) หรือลบข้อมูลอย่างถาวร ผู้พัฒนาจึงไม่มีส่วนรับผิดชอบหากเกิดเหตุการณ์ดังกล่าวขึ้นในการบริหารจัดการเซิร์ฟเวอร์ของคุณ ผู้ใช้บริการต้องรับผิดชอบต่อการจัดการชุมชนและระบบสมาชิกของตนเองอย่างเต็มรูปแบบ</li>
+                <li><strong>ความพร้อมในการให้บริการ:</strong> ผู้พัฒนาไม่รับประกันว่าบอทจะออนไลน์ 100% ระบบอาจมีการปิดปรับปรุง อัปเดต หรือขัดข้องทางเทคนิคโดยไม่จำเป็นต้องแจ้งให้ทราบล่วงหน้า</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        let lang = urlParams.get('lang') || 'en';
+        
+        function updateDisplay() {
+            if(lang === 'th') {
+                document.getElementById('lang-th').style.display = 'block';
+                document.getElementById('lang-en').style.display = 'none';
+            } else {
+                document.getElementById('lang-en').style.display = 'block';
+                document.getElementById('lang-th').style.display = 'none';
+            }
+        }
+        
+        function toggleLang() {
+            lang = lang === 'en' ? 'th' : 'en';
+            const newUrl = new URL(window.location);
+            newUrl.searchParams.set('lang', lang);
+            window.history.pushState({}, '', newUrl);
+            updateDisplay();
+        }
+        
+        updateDisplay();
+    </script>
+</body>
+</html>

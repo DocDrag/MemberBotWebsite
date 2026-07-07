@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Bot - Home</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: center; background-color: #0f172a; color: #f8fafc; padding: 50px 20px; }
+        .container { max-width: 600px; margin: 0 auto; background: #1e293b; padding: 40px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.3); position: relative; }
+        
+        /* สไตล์รูปอวตารบอท */
+        .bot-avatar { width: 120px; height: 120px; border-radius: 50%; border: 4px solid #5865F2; margin-bottom: 20px; box-shadow: 0 4px 10px rgba(88, 101, 242, 0.4); }
+        
+        h1 { color: #5865F2; margin-bottom: 10px; }
+        p { color: #94a3b8; font-size: 1.1em; margin-bottom: 30px; }
+        .btn { display: inline-block; padding: 12px 24px; background: #5865F2; color: white; text-decoration: none; border-radius: 6px; font-weight: bold; transition: 0.2s; }
+        .btn:hover { background: #404eed; }
+        .links { margin-top: 40px; border-top: 1px solid #334155; padding-top: 20px; }
+        .links a { color: #38bdf8; text-decoration: none; margin: 0 15px; font-size: 0.9em; }
+        .links a:hover { text-decoration: underline; }
+        
+        /* ปุ่มสลับภาษา */
+        .lang-switcher { position: absolute; top: 20px; right: 20px; }
+        .lang-btn { background: #334155; color: #f8fafc; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; font-weight: bold; font-size: 0.8em; }
+        .lang-btn:hover { background: #475569; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="lang-switcher">
+            <button class="lang-btn" onclick="switchLang()">TH / EN</button>
+        </div>
+
+        <img src="https://cdn.discordapp.com/avatars/934267449258422323/40a636ac4efe3288b790d5a4024b6b88.webp?size=240" alt="Member Bot Profile" class="bot-avatar">
+
+        <h1>Member Bot 🤖</h1>
+        
+        <div id="content-en">
+            <p>Your ultimate Discord assistant for membership management, automatic role assignment, and daily subscription quota checks.</p>
+            <a href="https://discord.com/oauth2/authorize?client_id=934267449258422323" class="btn">Invite Bot to Server</a>
+            <div class="links">
+                <a href="terms.html?lang=en">Terms of Service (ToS)</a>
+                <a href="privacy.html?lang=en">Privacy Policy</a>
+            </div>
+        </div>
+
+        <div id="content-th" style="display: none;">
+            <p>บอทผู้ช่วยจัดการระบบสมาชิก อัพยศอัตโนมัติ และตัดรอบรายวันสำหรับ Discord ของคุณ</p>
+            <a href="https://discord.com/oauth2/authorize?client_id=934267449258422323" class="btn">เชิญบอทเข้าเซิร์ฟเวอร์</a>
+            <div class="links">
+                <a href="terms.html?lang=th">ข้อกำหนดการให้บริการ (ToS)</a>
+                <a href="privacy.html?lang=th">นโยบายความเป็นส่วนตัว (Privacy Policy)</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentLang = 'en'; // ตั้งค่าเริ่มต้นเป็นภาษาอังกฤษ
+        function switchLang() {
+            if (currentLang === 'en') {
+                document.getElementById('content-en').style.display = 'none';
+                document.getElementById('content-th').style.display = 'block';
+                currentLang = 'th';
+            } else {
+                document.getElementById('content-en').style.display = 'block';
+                document.getElementById('content-th').style.display = 'none';
+                currentLang = 'en';
+            }
+        }
+    </script>
+</body>
+</html>

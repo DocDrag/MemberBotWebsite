@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Bot - Privacy Policy</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f8fafc; position: relative; }
+        h1 { color: #5865F2; border-bottom: 2px solid #5865F2; padding-bottom: 10px; }
+        .section { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); margin-bottom: 20px; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 10px; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #5865F2; text-decoration: none; font-weight: bold; }
+        .lang-btn { position: absolute; top: 20px; right: 20px; background: #e2e8f0; color: #334155; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-weight: bold; }
+        .contact-link { color: #5865F2; text-decoration: none; font-weight: bold; }
+        .contact-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <button class="lang-btn" onclick="toggleLang()">TH / EN</button>
+    <a href="index.html" class="back-link">← Home</a>
+
+    <div id="lang-en">
+        <h1>Privacy Policy</h1>
+        <div class="section">
+            <p>Member Bot highly values user privacy. We only collect and process data that is strictly necessary for the bot's core features (Membership Management):</p>
+            <ul>
+                <li><strong>General Chat Messages:</strong> <u>We do NOT read, store, or log any general chat messages.</u> The bot only listens to specific command executions and reaction interactions.</li>
+                <li><strong>Membership Data:</strong> To provide subscription functionality, the system stores specific necessary information, including <strong>User ID, Discord Username, Server ID, and Membership Expiration Date</strong>. This data is securely stored in a local database to facilitate automatic role management and quota checks.</li>
+                <li><strong>Data Sharing:</strong> We do NOT sell, rent, or share any collected data with third parties. All data is exclusively used for the operation of the Member Bot within your server.</li>
+                <li><strong>Data Management and Deletion:</strong> For the safety and integrity of the server system, we do not allow permanent deletion of user data from the database. Users and server administrators can only manage or reset membership records via the bot's provided commands.</li>
+            </ul>
+            <p style="margin-top: 30px; font-weight: bold;">📬 Contact Developer (Doc Drag)</p>
+            <p>You can contact the developer directly via Discord: <a href="https://discord.com/users/380265039472492554" target="_blank" class="contact-link">@cutterkun</a></p>
+        </div>
+    </div>
+
+    <div id="lang-th" style="display: none;">
+        <h1>นโยบายความเป็นส่วนตัว (Privacy Policy)</h1>
+        <div class="section">
+            <p>Member Bot ให้ความสำคัญกับความเป็นส่วนตัวของผู้ใช้อย่างสูงสุด เราจัดเก็บข้อมูลเท่าที่จำเป็นสำหรับการทำงานของระบบจัดการสมาชิกเท่านั้น ดังรายละเอียดต่อไปนี้:</p>
+            <ul>
+                <li><strong>ข้อมูลในประวัติแชทปกติ:</strong> <u>เราไม่มีการอ่าน จัดเก็บ หรือบันทึกประวัติการสนทนาทั่วไปของผู้ใช้</u> บอทจะตอบสนองต่อคำสั่งเฉพาะและการกดอีโมจิ (Reaction) เท่านั้น</li>
+                <li><strong>ข้อมูลระบบสมาชิก:</strong> เพื่อให้ระบบจัดการสมาชิกสามารถทำงานได้ บอทจะบันทึกข้อมูลที่จำเป็นเท่านั้น ได้แก่ <strong>User ID, ชื่อผู้ใช้ (Username), Server ID และวันที่หมดอายุของสมาชิก</strong> ข้อมูลเหล่านี้จะถูกบันทึกลงฐานข้อมูลเพื่อใช้ประกอบการอัพยศและตรวจสอบวันหมดอายุอัตโนมัติ</li>
+                <li><strong>การไม่เปิดเผยข้อมูล:</strong> เราไม่มีนโยบายขาย นำไปเช่า หรือแบ่งปันข้อมูลใดๆ ให้กับบุคคลที่สาม ข้อมูลทั้งหมดจะถูกใช้เพื่อประโยชน์ในการทำงานของบอทภายในเซิร์ฟเวอร์ของคุณเท่านั้น</li>
+                <li><strong>การจัดการและการลบข้อมูล:</strong> เพื่อความปลอดภัยและความเสถียรของระบบโดยรวม เราไม่อนุญาตให้มีการขอลบข้อมูลผู้ใช้ออกจากฐานข้อมูลอย่างถาวร ผู้ใช้หรือผู้ดูแลเซิร์ฟเวอร์สามารถทำได้เพียงจัดการหรือรีเซ็ตข้อมูลสมาชิกผ่านคำสั่งที่บอทมีให้เท่านั้น</li>
+            </ul>
+            <p style="margin-top: 30px; font-weight: bold;">📬 ช่องทางการติดต่อผู้พัฒนา (Doc Drag)</p>
+            <p>สามารถติดต่อผู้พัฒนาโดยตรงผ่านทาง Discord: <a href="https://discord.com/users/380265039472492554" target="_blank" class="contact-link">@cutterkun</a></p>
+        </div>
+    </div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        let lang = urlParams.get('lang') || 'en';
+        
+        function updateDisplay() {
+            if(lang === 'th') {
+                document.getElementById('lang-th').style.display = 'block';
+                document.getElementById('lang-en').style.display = 'none';
+            } else {
+                document.getElementById('lang-en').style.display = 'block';
+                document.getElementById('lang-th').style.display = 'none';
+            }
+        }
+        
+        function toggleLang() {
+            lang = lang === 'en' ? 'th' : 'en';
+            const newUrl = new URL(window.location);
+            newUrl.searchParams.set('lang', lang);
+            window.history.pushState({}, '', newUrl);
+            updateDisplay();
+        }
+        
+        updateDisplay();
+    </script>
+</body>
+</html>
